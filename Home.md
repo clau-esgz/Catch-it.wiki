@@ -1,4 +1,5 @@
 Welcome to the Catch-it wiki!
+
 Visión general:
 a.	Escriba un párrafo corto (3–6 oraciones) que explique su juego.
 ¡Catch It! Es un juego de atrapar objetivos con personaje principal llamado “Kirby”. El jugador controla este personaje para atrapar ítems para ganar puntaje y esquivar obstáculos obteniendo puntaje mientras se aumenta de nivel. Una vez llegado al puntaje requerido se aumenta la dificultad. 
