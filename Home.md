@@ -1,6 +1,7 @@
 Welcome to the Catch-it wiki!
 
 Visión general:
+
 a.	Escriba un párrafo corto (3–6 oraciones) que explique su juego.
 ¡Catch It! Es un juego de atrapar objetivos con personaje principal llamado “Kirby”. El jugador controla este personaje para atrapar ítems para ganar puntaje y esquivar obstáculos obteniendo puntaje mientras se aumenta de nivel. Una vez llegado al puntaje requerido se aumenta la dificultad. 
 El objetivo final será alcanzar el puntaje suficiente para llegar al último nivel para obtener la recompensa final.
@@ -22,6 +23,7 @@ Se espera que al llegar al nivel máximo el personaje llegará a su meta.
 
 
 Mecánica
+
 a.	¿Cuáles son los objetivos del personaje? Estos pueden dividirse en objetivos a corto, mediano y largo plazo.
 El objetivo es evitar los obstáculos y a la vez recolectar ítems para juntar el puntaje requerido para pasar de nivel el cual será cada vez más difícil. El objetivo a largo plazo plazo es alcanzar el mayor puntaje posible. 
 
@@ -62,6 +64,7 @@ misiones a voluntad?
 El mundo del juego son tres pantallas distintas, uno por cada nivel. Después de que se junto un puntaje requerido se pasara a la siguiente pantalla, esto con el objetivo que sea un poco mas dinámico. Los escenarios (niveles) cambiarán automáticamente después del puntaje requerido (no se podrán seleccionar para jugar independientemente). 
 
 Dinámica
+
 a.	¿Qué hardware requiere el juego (teclado, mouse, altavoces, gamepad, pantalla táctil)?
 ¿Qué teclas / botones se usan y cuáles son sus efectos? ¿Cómo se informa al jugador
 sobre el esquema de control (un documento manual separado, menús del juego,
@@ -100,6 +103,7 @@ No hay pausa en el juego ni funcionalidad de control de volumen. El jugador pued
 abandonar el juego en cualquier momento haciendo clic en la tecla scape para regresar al menú principal.
 
 Estética
+
 Los aspectos visuales, sonoros, narrativos y psicológicos del juego; estos son los elementos que afectan más directamente a la experiencia del jugador.
 a.	Describe el estilo y la sensación del juego. ¿El juego tiene lugar en un mundo rural, tecnológico o mágico? ¿Se siente el mundo del juego desordenado o escaso, ordenado o caótico, geométrico u orgánico? ¿El humor es alegre o serio? ¿El ritmo es relajante o frenético? Todos los elementos estéticos discutidos aquí deberían trabajar juntos y contribuir a crear un tema coherente y cohesivo.
 El juego se desarrolla con una estética de pixel art y con temática de Kirby. Mientras se aumenta de nivel el ambiente se volverá cada vez más caótico. 
